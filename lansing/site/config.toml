@@ -1,0 +1,178 @@
+base_url = "https://lansing.primals.eco"
+title = "Lansing — Capital Infrastructure Record"
+description = "The operating system underneath Michigan politics runs from 201 Townsend Street. Dykema Gossett, dark money vehicles, PAC compliance, recusals. Every claim sourced to FEC filings, LARA records, IRS 990 data, and court dockets."
+compile_sass = false
+build_search_index = true
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+generate_sitemap = true
+minify_html = true
+
+[link_checker]
+external_level = "warn"
+skip_prefixes = [
+    "https://mibusinessregistry.lara.state.mi.us",
+    "https://apps.michigan.gov/ichat",
+    "https://cfrs.michigan.gov",
+    "https://www.michbar.org",
+    "https://eu.freep.com",
+    "https://www.freep.com",
+    "https://www.detroitnews.com",
+]
+
+[[taxonomies]]
+name = "actors"
+feed = true
+
+[[taxonomies]]
+name = "entities"
+feed = true
+
+[[taxonomies]]
+name = "connections"
+
+[markdown]
+smart_punctuation = true
+
+[search]
+include_title = true
+include_description = true
+include_content = true
+
+[extra]
+author = "Citizens of Michigan"
+repo_url = "https://github.com/amicusContra/lansing"
+contact_email = "hello@clutchjustice.com"
+
+# Actor registry — canonical facts for shortcodes
+[extra.actors.barrett]
+display = "Rep. Tom Barrett"
+short = "Barrett"
+role = "U.S. House MI-7 (R)"
+tier = 1
+page = "/actors/tom-barrett/"
+dykema_pac_amount = "$4,000"
+dykema_pac_source = "FEC C00342113"
+afp_action_amount = "$477,780"
+afp_action_pct = "44.8%"
+afp_action_source = "FEC independent expenditure filings"
+nrcc_spend = "$6,300,000"
+nrcc_source = "FEC party committee filings"
+griffin_amount = "$7,000"
+griffin_source = "FEC individual contributions"
+schwarzman_note = "maxed out"
+roe_consulting = "$114,000+"
+roe_source = "FEC disbursements, Roe Strategic LLC"
+
+[extra.actors.wilk]
+display = "W. Alan Wilk"
+short = "Wilk"
+role = "Dark money architect (Dykema)"
+tier = 2
+page = "/actors/w-alan-wilk/"
+vehicle_count = "7+"
+vehicle_source = "LARA entity filings"
+phone = "517-374-9122"
+email = "wawilk@dykema.com"
+
+[extra.actors.moore]
+display = "Renae Moore"
+short = "Moore"
+role = "Compliance officer (Dykema)"
+tier = 2
+page = "/actors/renae-moore/"
+account_count = "80+"
+account_source = "Feb 26, 2025 sworn testimony, Ingham County District Court"
+phone = "517-374-9121"
+email = "rmoore@dykema.com"
+entity_roles = "6+"
+entity_roles_source = "LARA filings, court testimony"
+
+[extra.actors.tremblay]
+display = "Judge Patricia Tremblay"
+short = "Tremblay"
+role = "30th Circuit Court, Ingham County"
+tier = 3
+page = "/actors/judge-tremblay/"
+overlap_years = "18"
+overlap_source = "Ingham County Bar / campaign finance records"
+
+[extra.actors.banks]
+display = "Brian Roderick Banks"
+short = "Banks"
+role = "9 convictions, charter school operator"
+tier = 2
+convictions = "9 criminal convictions (6 felony, 3 misdemeanor)"
+conviction_count = "9"
+conviction_source = "ICHAT SID 2029469K"
+
+[extra.actors.daniels]
+display = "Kenneth Daniels"
+short = "Daniels"
+role = "SDJ president, federal felon"
+tier = 3
+ring_amount = "$21M"
+ring_source = "DEA May 12, 2014"
+
+[extra.actors.chatfield]
+display = "Lee Chatfield"
+short = "Chatfield"
+role = "Former House Speaker, 13 felony charges"
+tier = 2
+felony_count = "13"
+felony_source = "Ingham County criminal charges"
+
+[extra.actors.keel]
+display = "Aaron Keel"
+short = "Keel"
+role = "Dykema revolving door (MASB → House → Treasury → Dykema)"
+tier = 3
+
+# Entity registry
+[extra.entities.dykema]
+display = "Dykema Gossett PLLC"
+short = "Dykema"
+type = "Law firm"
+page = "/actors/dykema-gossett/"
+address = "201 Townsend Street, Lansing, MI"
+phone = "517-374-9100"
+
+[extra.entities.dykema_federal_pac]
+display = "Dykema Gossett Federal PAC"
+short = "Dykema Fed PAC"
+type = "PAC"
+fec_id = "C00342113"
+total_disbursed = "$131,000"
+candidate_count = "47"
+candidate_parties = "both"
+total_source = "FEC C00342113"
+
+[extra.entities.dykema_state_pac]
+display = "Dykema Gossett State PAC"
+short = "Dykema State PAC"
+type = "PAC"
+total_since_2017 = "$725,000+"
+total_source = "TransparencyUSA"
+duggan_amount = "$13,500"
+yancey_amount = "$250"
+
+[extra.entities.sdj]
+display = "Save Detroit Jobs"
+short = "SDJ"
+type = "501(c)(4)"
+lara_id = "802002459"
+phone = "517-374-9100"
+expenditure = "$84,000"
+expenditure_source = "IRS 990, TransparencyUSA"
+
+[extra.entities.peninsula_fund]
+display = "Peninsula Fund"
+short = "Peninsula Fund"
+type = "501(c)(4)"
+
+[extra.entities.rffw]
+display = "RFFW LLC"
+short = "RFFW"
+type = "LLC"
+complaint_amount = "$1,000,000"
+complaint_source = "Campaign finance complaint"

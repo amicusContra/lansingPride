@@ -1,0 +1,61 @@
+# Content Manifest — lansing.primals.eco
+# Generated: 2026-10-10T02:41:11Z
+# Hash: BLAKE3
+
+[[pages]]
+path = "content/actors/dykema-gossett.md"
+slug = "/actors/dykema-gossett/"
+blake3 = "a7063ef726aa6802a99596faef6d67daa3381abe5d47cddab5927889ef14e871"
+
+[[pages]]
+path = "content/actors/_index.md"
+slug = "/actors/"
+blake3 = "54d3c466431c20b79f64b09635d312e48054bb12798b20f2fb6546437580fa4c"
+
+[[pages]]
+path = "content/actors/judge-tremblay.md"
+slug = "/actors/judge-tremblay/"
+blake3 = "f7e567762c2930867ceb7d71081bc7f65ad4528791b921079018a5838256e0fa"
+
+[[pages]]
+path = "content/actors/renae-moore.md"
+slug = "/actors/renae-moore/"
+blake3 = "b8e735eef1f0f7ec103d91aa27e36833a9ddcd721bae9ed08b9581bd7a1ee254"
+
+[[pages]]
+path = "content/actors/tom-barrett.md"
+slug = "/actors/tom-barrett/"
+blake3 = "ee9d1ec932d5ae3851fb0f16c4abdb88802df9907997e640d970d0781144bcb6"
+
+[[pages]]
+path = "content/actors/w-alan-wilk.md"
+slug = "/actors/w-alan-wilk/"
+blake3 = "cfb3cc077eaa374dfd013e200db1b6bbd079c088ab63f6b39a6f589747f268bd"
+
+[[pages]]
+path = "content/analysis/capital-kernel.md"
+slug = "/analysis/capital-kernel/"
+blake3 = "331a8a9479e7ffa43fcd1d8cb6f64b10feb367e04689302b3efdbe77a4129d27"
+
+[[pages]]
+path = "content/analysis/_index.md"
+slug = "/analysis/"
+blake3 = "1bfea410a25f516664fb7ade47a73c0dc2991fa8ac2211b3c20cfed2a80ef37c"
+
+[[pages]]
+path = "content/evidence/_index.md"
+slug = "/evidence/"
+blake3 = "3994495aec8dbaa10d2440450686df2869e393599cf9e69d68dddd5425bf646c"
+
+[[pages]]
+path = "content/_index.md"
+slug = "/_index/"
+blake3 = "735b416427b6fc3f02d66a3c1203d6052d537f5407cc9e5266f1e619ec3ab9cf"
+
+[[pages]]
+path = "content/timeline/_index.md"
+slug = "/timeline/"
+blake3 = "b20f5282bd0108fb7473c89cf298a712290e3484d9cbf18a8a7c008bda72dd42"
+
+# Root hash
+root_hash = "570a8a5a3cef4d02c83252dac5327f788ffec3e239fe68bbdc42a0f86b1e200e"

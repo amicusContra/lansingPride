@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% import "macros/subpath.html" as subpath %}
+
+{% block content %}
+<div class="page-content home-content">
+  {{ subpath::links(html=section.content, base=config.base_url) }}
+</div>
+{% endblock %}
